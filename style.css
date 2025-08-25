@@ -58,3 +58,26 @@ header ul li a {
   padding: 10px 20px;
   background: white;
   color: #333;
+}
+/* Features Section */
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 50px 20px;
+  background: white;
+}
+
+.feature {
+  text-align: center;
+  width: 30%;
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.feature h2 {
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
